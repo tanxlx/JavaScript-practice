@@ -13,3 +13,14 @@ switch (signal.toLowerCase()){
     default:
          console.log("Invalid signal color.");
 }
+
+
+
+
+let name = "tanveer";
+
+console.log(name.length);
+console.log(name.indexOf("t"));
+console.log(name[2]);
+
+
