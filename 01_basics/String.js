@@ -89,9 +89,8 @@ switch (monthName){
 }  
 
 
-
-function reversestring(str){
-    return str.split(" ").reverse().join(" ");
-}
-console.log("reversestring :", ("tanveer bano"));
+// function reversestring(str){
+    // return str.split(" ").reverse().join(" ");
+//}
+// console.log("reversestring :", reversestring.toUpperCase("tanveer bano"));
 
